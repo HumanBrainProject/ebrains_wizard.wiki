@@ -1,4 +1,4 @@
-## EBRAINS Metadata Wizard - Backend
+## Environment variables
 
 The backend server require the following environment variables to be set:
 
