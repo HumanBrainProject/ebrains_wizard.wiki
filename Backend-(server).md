@@ -14,3 +14,9 @@ To set environment variables locally
 
     
 Note for mac users: if you are using zsh ("Z shell") and not bash, use `.zshrc` instead of `.bash_profile`
+
+## Sending emails during development
+In order to send emails during development, it is possible to make a copy of the [mail_credentials_template.js](https://github.com/HumanBrainProject/ebrains_wizard/blob/main/server/mail-setup/mail_credentials_template.js), rename it to `mail_credentials.js` and add your preferred email username and password. Note: the `mail_credentials.js` is added in the .gitignore, but take extra care that you don't accidentally commit this file to GitHub. 
+
+Note: This could potentially also be changed to use environment variables instead
+
