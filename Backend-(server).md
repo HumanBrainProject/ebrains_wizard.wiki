@@ -2,10 +2,10 @@
 
 The backend server require the following environment variables to be set:
 
-  - RELAY_HOST
-  - EMAIL_ADDRESS_SENDER
-  - EMAIL_ADDRESS_CURATION_SUPPORT
-  - OIDC_CLIENT_SECRET
+  - RELAY_HOST (production only)
+  - EMAIL_ADDRESS_SENDER (production only)
+  - EMAIL_ADDRESS_CURATION_SUPPORT (production only)
+  - OIDC_CLIENT_SECRET (see also [OIDC client](https://github.com/HumanBrainProject/ebrains_wizard/wiki/OIDC-Service-account))
 
 
 To set environment variables locally
