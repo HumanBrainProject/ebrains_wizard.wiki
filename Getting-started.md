@@ -2,7 +2,8 @@
 
 1. Get Visual Studio Code [here](https://code.visualstudio.com) if you don't already have a preferred integrated development environment (IDE)
 2. Clone the GitHub repository and open in Visual Studio Code
-3. Open a new terminal and run the following commands:
+3. See the section about setting up [backend environment variables](https://github.com/HumanBrainProject/ebrains_wizard/wiki/Backend-(server)#environment-variables)
+4. Open a new terminal and run the following commands:
 
   - `npm install --force` do get all the dependencies
 
