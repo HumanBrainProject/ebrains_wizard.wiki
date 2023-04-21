@@ -5,7 +5,7 @@
 3. See the section about setting up [backend environment variables](https://github.com/HumanBrainProject/ebrains_wizard/wiki/Backend-(server)#environment-variables)
 4. Open a new terminal and run the following commands:
 
-  - `npm install --force` do get all the dependencies
+  - `npm install --force` to get all the dependencies
 
   - `npm run devstart` to work on backend
 
