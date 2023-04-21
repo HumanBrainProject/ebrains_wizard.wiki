@@ -4,7 +4,7 @@ See [Deploy app from docker image on open shift - EBRAINS Wiki](https://wiki.ebr
 Contact [@ehennestad](https://github.com/ehennestad) to be added as a member to the ebrains-metadata-wizard project on the [EBRAINS docker registry (Harbor)](https://docker-registry.ebrains.eu/harbor/projects)
 
 Note: 
-Use the docker file present in this repository and follow the instructions above.
+Use the docker file present in this repository and follow the instructions from the guide above.
 
 ### Some useful commands:
 To build, use the following command:
