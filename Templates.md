@@ -10,7 +10,7 @@ This document provides an explanation of how the schema processing system works.
 
 ### Purpose
 
-The `assembleRJSFSchemas` function orchestrates the schema processing pipeline by transforms modular schema templates into complete, self-contained schemas:
+The `assembleRJSFSchemas` function orchestrates the schema processing pipeline by transforming modular schema templates into complete, self-contained schemas:
 
 1. Injects controlled term- and other metadata instances from the Knowledge Graph into the schemas
 2. Resolves references between schema files (RJSF does not natively support external schema references (i.e a reference to a schema in an external file))
